@@ -7,3 +7,11 @@ authors:
     given-names: Nicholas
     website: "https://www.nickanderson.us/"
 repository-code: "https://github.com/andenick/stvg"
+license: MIT
+abstract: >-
+  A banking simulation with a C++ engine and a browser interface. The player
+  manages a bank through changing economic conditions from 1945 to 2040.
+keywords:
+  - banking
+  - simulation
+  - economics
