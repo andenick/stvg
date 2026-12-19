@@ -11,11 +11,10 @@ the telemetry instrumentation.
    Svelte frontend from its `static/` dir plus the REST/WS API). The harness does
    not start the server — start it yourself first (e.g. `play.ps1` at project root,
    or run the built `stvg_server` binary).
-2. **Edge installed** at the hard-coded path
-   `C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe`. The scripts use
-   `puppeteer-core` (no bundled Chromium download) and point `executablePath` at
-   this Edge. If Edge lives elsewhere, edit the `EDGE` const at the top of each
-   script.
+2. **Edge installed.** Set `EDGE_PATH` to the `msedge` executable (see `.env.example`
+   in the repository root); when it is unset the scripts fall back to the default
+   Windows install location of Edge. The scripts use `puppeteer-core` (no bundled
+   Chromium download) and point `executablePath` at this Edge.
 3. **`puppeteer-core` resolvable.** It is pinned in this directory's `package.json`
    and installed in the local `./node_modules`. Run the tools **from this
    `_playtest/` directory** (or from `harness/` — Node walks up to

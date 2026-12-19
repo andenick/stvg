@@ -209,7 +209,7 @@ next playtest is fully recorded).
 ## 11. The hire-archetype roster (produced 2026-06-11 per Addendum A.7)
 
 **Was the original list found?** **No.** An exhaustive case-insensitive search of
-`<workspace>/STVG` (including `Archive/`, which holds only the legacy SDL2 engine and CMake
+the project folder (including `Archive/`, which holds only the legacy SDL2 engine and CMake
 test artifacts — no design docs) turned up nothing beyond the four vocabularies already
 known: NORTH_STAR §7's five *competitor-bank* archetypes (Traditionalist, Gunslinger,
 Innovator, Politician, Survivor), NORTH_STAR §8's "relationship banking," and

@@ -1,6 +1,8 @@
 /* Verify honest < crony pitch length across ALL families via the in-page hook. */
 const puppeteer = require('puppeteer-core');
-const EDGE = 'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe';
+// Set EDGE_PATH to your msedge executable; the Windows default install location is the fallback.
+const EDGE = process.env.EDGE_PATH ||
+  'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe';
 const sleep = (ms) => new Promise(r => setTimeout(r, ms));
 
 (async () => {

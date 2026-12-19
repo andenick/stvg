@@ -1,0 +1,158 @@
+# Recorded exemptions for the Portable Paths checker.
+# Whole-file entries are used only where every flagged line in the file has the same public reason.
+# Entries with a pattern cover the public uses in files that also needed rewrites or carry other text.
+
+[[allow]]
+path = "CITATION.cff"
+class = "private-name"
+reason = "Author name and personal-site link in the citation metadata; allowed in public repositories by the author identity policy"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "LICENSE"
+class = "private-name"
+reason = "Copyright holder name (the author); allowed in public repositories by the author identity policy"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "Technical/StatisticalEngine/include/stvg/simulation/CharacterGenerator.h"
+class = "private-name"
+reason = "Lists of common given and family names used to generate fictional characters; not references to any person"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "Technical/StatisticalEngine/include/stvg/simulation/TraderAI.h"
+class = "private-name"
+reason = "Lists of common given and family names used to generate fictional traders; not references to any person"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "Technical/StatisticalEngine/include/stvg/simulation/CharacterEngine.h"
+class = "private-name"
+reason = "List of common first names used to generate fictional characters; not a reference to any person"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "Technical/StatisticalEngine/include/stvg/simulation/CompetitorEngine.h"
+class = "private-name"
+reason = "Fictional competitor-bank executives in game data; not references to any person"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "Technical/StatisticalEngine/frontend/src/lib/characters/registry.ts"
+class = "private-name"
+reason = "Fictional non-player characters and a historical US president in the character registry (game content)"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "Technical/_playtest/archive_probes/shoot_p4_clean.js"
+class = "private-name"
+reason = "Fictional non-player character name used in a screenshot probe (game content)"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "Technical/StatisticalEngine/src/game/CEOAbilityHandler.cpp"
+class = "private-name"
+reason = "Fictional CEO character name in a log message (game content)"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "Technical/StatisticalEngine/data/ceos/ceos.json"
+class = "private-name"
+reason = "Playable CEO roster: fictional characters and historical public figures, game content; every flagged line is a character name"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "Technical/StatisticalEngine/data/events/historical_events.json"
+class = "private-name"
+reason = "Game event text about historical episodes (a Fed rate shock, a bank regulation, an inflation episode, a county bankruptcy) and the public figures in them"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "Technical/Content/kb_mining/characters_1945_1972.json"
+class = "private-name"
+reason = "Candidate historical characters (central bankers and officials, 1945-1972) for game content; public figures"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "Technical/Content/kb_mining/events_1945_1972_candidates.json"
+class = "private-name"
+reason = "Candidate historical event note naming a public central banker; game content"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "Technical/StatisticalEngine/frontend/package-lock.json"
+pattern = "tests/projects/workspace/packages"
+class = "private-name"
+reason = "Workspace glob copied from an npm dependency's own manifest; unrelated to any private layout"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "NORTH_STAR.md"
+pattern = "(?i)[V]olcker"
+class = "private-name"
+reason = "Names the Fed chairman and the financial regulation rule that the game's historical eras and events model; public historical subject"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "README.md"
+pattern = "(?i)[V]olcker"
+class = "private-name"
+reason = "Names the historical rate episode that a game era models; public historical subject"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "Technical/StatisticalEngine/README.md"
+pattern = "(?i)[V]olcker"
+class = "private-name"
+reason = "Names the historical Fed chairman whose CEO profile is selectable in the game; public historical subject"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "Technical/StatisticalEngine/frontend/src/lib/**"
+pattern = "(?i)[V]olcker"
+class = "private-name"
+reason = "Label and flag for the historical financial regulation rule that the game models; public historical subject"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "Technical/StatisticalEngine/include/stvg/core/*.h"
+pattern = "(?i)[V]olcker|Robert (McNamara|Rubin)"
+class = "private-name"
+reason = "Era text, regulation text and CEO profile names for historical public figures and episodes modelled by the game"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "Technical/StatisticalEngine/src/autoplay_main.cpp"
+pattern = "(?i)[V]olcker"
+class = "private-name"
+reason = "Command-line help example naming the historical CEO profile id; public historical subject"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "Technical/StatisticalEngine/tests/**"
+pattern = "(?i)[V]olcker"
+class = "private-name"
+reason = "Unit tests that select the historical CEO profile and crisis ids by id and name; public historical subject"
+owner = "repository-maintainer"
+review_by = 2027-06-30

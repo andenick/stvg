@@ -40,8 +40,9 @@ docker build -t stvg:local .
 docker run --rm -p 8080:8080 -v stvg_data:/var/lib/stvg stvg:local
 ```
 
-**No API keys are required.** The engine and the frontend are fully offline; there is
-no `.env` to fill in, and `analyze_session.py` is standard-library-only (no `pip install`).
+**No API keys are required.** The engine and the frontend are fully offline, and
+`analyze_session.py` is standard-library-only (no `pip install`). See **Setup** below for the
+optional settings file.
 
 ## The Game
 
@@ -196,6 +197,21 @@ big ones, and watch portraits pop on era/credibility beats. Everything you do is
 playtest **telemetry lands in `Technical/StatisticalEngine/telemetry/` as `session_*.jsonl`**,
 and `python Technical/_playtest/analyze_session.py <session.jsonl> -o report.md` renders a
 session report for tuning pace, the money curve, and portrait cadence.
+
+## Setup
+
+Everything runs from the folder you cloned.
+
+1. Install the web frontend dependencies: `cd Technical/StatisticalEngine/frontend && npm ci`
+   (the engine is built with CMake; see Quick Start).
+2. Create your settings file: copy `.env.example` to `.env`. Every variable is optional and has a
+   working default; `STVG_DATA_DIR` is where saves and telemetry go, and `EDGE_PATH` is the
+   Edge executable used by the playtest scripts.
+3. Check the setup: `python scripts/check_setup.py` prints `OK` or `MISSING <name>: <how to fix>`
+   for each item and exits 1 only if a required item is missing (none are required).
+
+Paths: JavaScript resolves locations through `paths.mjs`; precedence is environment variable,
+`.env`, then a default inside the repository.
 
 ## License
 
